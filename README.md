@@ -1,6 +1,6 @@
 # Exact-Gram Cheeseburger, One Line
 
-A tiny program for the make.fun One-Line Cheeseburger Recipe bounty. It
+A tiny program for the make.fun [One-Line Cheeseburger Recipe](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27) bounty. It
 writes one recipe line of at most 160 characters to `entry.txt`: exact gram
 weights for the bun, beef, salt, American cheese, ketchup, mustard,
 pickles and diced onion, an exact griddle temperature and sear time, a
